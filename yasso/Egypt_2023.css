@@ -1,0 +1,25 @@
+body
+{
+    background: linear-gradient( to left , rgb(0, 255, 242) , rgb(3, 38, 155));
+}
+
+
+#Egypt_2023
+{
+    color: cyan;
+    text-align: center;
+    font-size:90px
+}
+.container
+{
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient( to right ,  rgb(0, 255, 242) , rgb(3, 38, 155));
+    margin-top:100px;
+
+}
+.all
+{
+    text-decoration:none;
+    color:rgb(207, 245, 255); 
+}

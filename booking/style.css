@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#back{
+    position:absolute;
+    margin: 20px;
+    font-size: 20px;
+    
+}
+.background{
+    width: 100%;
+    height:fit-content;
+    opacity: 0.8;
+    position: fixed;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+}
+
+.elements{
+    margin-left: 55px;   
+}
+ .imgss {
+    height: 250px;
+    width: 375px
+}
+.content h1 {
+    margin-top: 0;
+}
+
+.iconnn{
+    margin-left: 55px;
+    display: flex;
+}
+#btn1{
+    margin-top: 10px;
+    padding: 5px;
+    background: transparent;
+}
+#btn1:hover{
+    background-color: rgb(131, 255, 172);
+}
+.content{
+    display: flex;
+    position: absolute; 
+    padding: 40px;
+    margin: 50px 0 0 40px;
+    background-color: #fff5e4d3;
+    border: 1px black solid ;
+    width: 60%;
+}
+.content1{
+    margin: 400px 0 0 40px;
+    display: flex;
+    position: absolute; 
+    padding: 40px;
+    background-color: #fff5e4d3;
+    border: 1px black solid ;
+    width: 60%;
+}
+.content2{
+    margin: 800px 0 0 40px;
+    display: flex;
+    position: absolute; 
+    padding: 40px;
+    background-color: #fff5e4d3;
+    border: 1px black solid ;
+    width: 60%;
+}
+
+.content3{
+    margin: 1200px 0 0 40px;
+    display: flex;
+    position: absolute; 
+    padding: 40px;
+    background-color: #fff5e4d3;
+    border: 1px black solid ;
+    width: 60%;
+}
+
+
